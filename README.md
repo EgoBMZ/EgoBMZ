@@ -34,9 +34,11 @@ Hola, soy Diego, o simplemente Ego. Desarrollo desde Barranquilla, Colombia: lle
 </p>
 
 <a href="https://egobmz.github.io/Hojalu/"><img src="assets/hojalu.svg" width="410" alt="Hojalu: saca el texto de los libros en PDF que son solo fotos."></a>
-<a href="https://github.com/EgoBMZ/yayo-ya"><img src="assets/yayo-ya.svg" width="410" alt="Yayo, ya!: el público manda su chisme por QR y vota en vivo durante el show."></a>
+<a href="https://egobmz.github.io/yayo-ya/"><img src="assets/yayo-ya.svg" width="410" alt="Yayo, ya!: el público manda su chisme por QR y vota en vivo durante el show."></a>
 
 **Hojalu** sirve para esos libros en PDF hechos con fotos, como los de CamScanner, de los que no se puede copiar nada: lee las fotos y te da el texto. Es de código abierto, tanto la [web](https://github.com/EgoBMZ/Hojalu) como la [app para iPhone](https://github.com/EgoBMZ/Hojalu-app). La app aún no está en la App Store, pero puedes [instalarla desde un Mac](https://github.com/EgoBMZ/Hojalu-app#instalarla-en-tu-iphone).
+
+**Yayo, ya!** es un prototipo para el show del comediante Yayo Ocampo: cambia los papelitos del público por un QR y una votación en vivo. Puedes [probar la demo](https://egobmz.github.io/yayo-ya/) o [ver el código](https://github.com/EgoBMZ/yayo-ya).
 
 ## Con qué trabajo
 
