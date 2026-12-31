@@ -1,61 +1,34 @@
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=E85D3D&height=250&section=header&text=Hi%20there,%20I'm%20EgoBMZ!&fontSize=70&fontColor=ffffff" width="100%" />
-
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=E85D3D&center=true&vCenter=true&width=600&lines=Mobile+%26+Web+Developer+%F0%9F%93%B1%F0%9F%92%BB;React+Native+%2B+Expo+%2B+Next.js;15%2B+Apps+shipped+to+production" alt="Typing SVG" />
-  </a>
-
-  <p align="center">
-    <a href="https://www.linkedin.com/in/egobmz/"><img src="https://img.shields.io/badge/-LinkedIn-0072b1?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  </p>
-</div>
-
-<br />
-
-### 👨‍💻 About Me
-- 🔭 Actualmente construyendo aplicaciones de alto rendimiento en **React Native**, **Expo** y **Next.js**.
-- 🌱 Siempre aprendiendo y llevando al límite los patrones modernos de **UI/UX**.
-- 🚀 **15+** apps enviadas a producción.
-- ⚡ **3+** años de experiencia dedicada.
-- 🤝 Creo en el **100% de pasión por el oficio**, entregando productos que se ven y se sienten premium.
-- 💬 Pregúntame sobre **Mobile Development, ecosistema React y arquitectura frontend**.
-
-<br />
-
-### 🛠️ Tech Stack & Tools
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,nodejs,firebase,graphql,git,figma&theme=dark" />
-  </a>
+<p>
+<a href="https://egobmz.vercel.app">
+  <picture>
+    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/portada-oscuro-movil.svg">
+    <source media="(max-width: 600px)" srcset="assets/portada-claro-movil.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/portada-oscuro.svg">
+    <img src="assets/portada-claro.svg" width="100%" alt="Diego Berrio, desarrollador móvil y web. Creo apps rápidas y cuidadas con React Native, Expo y Next.js.">
+  </picture>
+</a>
 </p>
 
-<br />
+Hola, soy Diego, o simplemente Ego. Desarrollo desde Barranquilla, Colombia: llevo **más de 3 años** en esto y **más de 15 apps** en producción. Me importan la arquitectura limpia, las animaciones fluidas y que todo cargue rápido.
 
-### 📊 GitHub Stats
+**[Portafolio](https://egobmz.vercel.app)** &nbsp;·&nbsp; **[LinkedIn](https://www.linkedin.com/in/egobmz/)** &nbsp;·&nbsp; **[Ribeor](https://ribeor.vercel.app)**
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=EgoBMZ&show_icons=true&theme=radical&hide_border=true&bg_color=0D0D0D&title_color=E85D3D&icon_color=E85D3D&text_color=A09C97" alt="EgoBMZ's GitHub stats" height="195" />
-  <img src="https://streak-stats.demolab.com?user=EgoBMZ&theme=radical&hide_border=true&background=0D0D0D&ring=E85D3D&fire=E85D3D&currStreakLabel=E85D3D&sideNums=A09C97&sideLabels=A09C97&dates=A09C97" alt="EgoBMZ's Streak" height="195" />
-</div>
+## Proyectos
 
-<br />
+<a href="https://egobmz.github.io/Hojalu/"><img src="assets/hojalu.svg" width="410" alt="Hojalu: texto limpio de tus libros en PDF, sin que salgan de tu equipo."></a>
+<a href="https://aurareadhp.vercel.app"><img src="assets/auraread.svg" width="410" alt="AuraRead: tus PDF, convertidos en libros interactivos con narrador de voz."></a>
+<a href="https://apaxho.vercel.app"><img src="assets/apaxho.svg" width="410" alt="Apaxho: un jardín que florece con las notas que cruzas con tu persona favorita."></a>
+<a href="https://github.com/EgoBMZ/yayo-ya"><img src="assets/yayo-ya.svg" width="410" alt="Yayo, ya!: el público manda su chisme por QR y vota en vivo durante el show."></a>
 
-### 📈 Activity Graph
+**Hojalu** es de código abierto. Puedes [ver cómo funciona o colaborar](https://github.com/EgoBMZ/Hojalu).
 
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=EgoBMZ&theme=react-dark&bg_color=0D0D0D&color=E85D3D&line=E85D3D&point=ffffff&hide_border=true" width="100%" />
-</div>
+## Con qué trabajo
 
-<br />
+**Móvil:** React Native, Expo, Reanimated<br>
+**Web:** React, Next.js, TypeScript, Tailwind CSS<br>
+**Datos y servidor:** Node.js, Firebase, GraphQL<br>
+**Diseño:** Figma
 
-### 🏆 Trophies
+## Hablemos
 
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=EgoBMZ&theme=radical&no-frame=true&no-bg=true&column=7&margin-w=8&margin-h=8" />
-</div>
-
-<br />
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=E85D3D&height=100&section=footer" width="100%" />
-</div>
+¿Tienes una app en mente o una que necesita mejorar? [Escríbeme por LinkedIn](https://www.linkedin.com/in/egobmz/).
