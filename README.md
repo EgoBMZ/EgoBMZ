@@ -28,15 +28,15 @@ Hola, soy Diego, o simplemente Ego. Desarrollo desde Barranquilla, Colombia: lle
 <a href="https://github.com/EgoBMZ/Hojalu-app">
   <picture>
     <source media="(max-width: 600px)" srcset="assets/hojalu-app-movil.svg">
-    <img src="assets/hojalu-app.svg" width="824" alt="Hojalu para iPhone: lee tus libros en PDF en el teléfono, sin cuenta y sin internet.">
+    <img src="assets/hojalu-app.svg" width="824" alt="Hojalu para iPhone: lee los libros en PDF hechos con fotos y te da el texto, sin internet.">
   </picture>
 </a>
 </p>
 
-<a href="https://egobmz.github.io/Hojalu/"><img src="assets/hojalu.svg" width="410" alt="Hojalu: texto limpio de tus libros en PDF, sin que salgan de tu equipo."></a>
+<a href="https://egobmz.github.io/Hojalu/"><img src="assets/hojalu.svg" width="410" alt="Hojalu: saca el texto de los libros en PDF que son solo fotos."></a>
 <a href="https://github.com/EgoBMZ/yayo-ya"><img src="assets/yayo-ya.svg" width="410" alt="Yayo, ya!: el público manda su chisme por QR y vota en vivo durante el show."></a>
 
-**Hojalu** es de código abierto, tanto la [web](https://github.com/EgoBMZ/Hojalu) como la [app para iPhone](https://github.com/EgoBMZ/Hojalu-app). La app aún no está en la App Store, pero puedes [instalarla desde un Mac](https://github.com/EgoBMZ/Hojalu-app#instalarla-en-tu-iphone).
+**Hojalu** sirve para esos libros en PDF hechos con fotos, como los de CamScanner, de los que no se puede copiar nada: lee las fotos y te da el texto. Es de código abierto, tanto la [web](https://github.com/EgoBMZ/Hojalu) como la [app para iPhone](https://github.com/EgoBMZ/Hojalu-app). La app aún no está en la App Store, pero puedes [instalarla desde un Mac](https://github.com/EgoBMZ/Hojalu-app#instalarla-en-tu-iphone).
 
 ## Con qué trabajo
 
