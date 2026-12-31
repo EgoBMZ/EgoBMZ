@@ -11,7 +11,7 @@
 
 Hola, soy Diego, o simplemente Ego. Desarrollo desde Barranquilla, Colombia: llevo **más de 3 años** en esto y **más de 15 apps** en producción. Me importan la arquitectura limpia, las animaciones fluidas y que todo cargue rápido.
 
-**[Portafolio](https://egobmz.vercel.app)** &nbsp;·&nbsp; **[LinkedIn](https://www.linkedin.com/in/egobmz/)**
+**[Portafolio](https://egobmz.vercel.app)** &nbsp;·&nbsp; **[LinkedIn](https://www.linkedin.com/in/egobmz/)** &nbsp;·&nbsp; **[Instagram](https://www.instagram.com/egobmz/)**
 
 ## Proyectos
 
