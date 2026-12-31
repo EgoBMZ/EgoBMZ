@@ -16,6 +16,15 @@ Hola, soy Diego, o simplemente Ego. Desarrollo desde Barranquilla, Colombia: lle
 ## Proyectos
 
 <p>
+<a href="https://egobmz.vercel.app">
+  <picture>
+    <source media="(max-width: 600px)" srcset="assets/portafolio-movil.svg">
+    <img src="assets/portafolio.svg" width="824" alt="Mi portafolio: mira y prueba mis proyectos en una web hecha para jugar.">
+  </picture>
+</a>
+</p>
+
+<p>
 <a href="https://github.com/EgoBMZ/Hojalu-app">
   <picture>
     <source media="(max-width: 600px)" srcset="assets/hojalu-app-movil.svg">
